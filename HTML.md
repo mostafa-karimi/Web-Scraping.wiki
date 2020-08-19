@@ -64,3 +64,7 @@ elements: **<dt>** for keyword and **<dd>** for its description.
 * JavaScript can appear broadly in **three forms**: explicitly in a <script> element, implicitly by referring to an external JavaScript within a <script> element, and implicitly as an event in an HTML element.
 
 * To begin a table we make use of **<table>**. We start new lines with **<tr>**. Within **<tr>**, we can either use **<td>** for defining cells or **<th>** for header cells.
+
+* **Parsing** HTML occurs by the browser to display HTML content nicely, and also by parsers in R to construct useful representations of HTML documents in our programming environment.
+
+* **Reading** functions differ from parsing functions in that the former do not care to understand the formal grammar that underlies HTML but merely recognize the sequence of symbols included in the HTML file.

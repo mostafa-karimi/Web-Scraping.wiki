@@ -1,1 +1,0 @@
-Source: Automated Data Collection with R

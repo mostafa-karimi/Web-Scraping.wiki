@@ -2,6 +2,8 @@ Source: Automated Data Collection with R
 
 * **HTML**: HyperText Markup Language
 
+* HTML itself is not a programming language. HTML is a **markup language** that describes content and defines its presentation.
+
 * Although each **revision** of HTML has established new features and restructured old ones, the basic grammar of HTML documents has not changed much over the years.
 
 * An HTML file is basically nothing but **plain text**.
@@ -32,7 +34,7 @@ Source: Automated Data Collection with R
 
 * The **link tag** is used to link to and include information and external files.
 
-* The **<link> element** is empty and used within the <head> element.
+* The **<link>** element is empty and used within the <head> element.
 
 * Tags like **<b>, <i>, <strong>** are layout tags that refer to bold, italics, and strong emphasis.
 
@@ -44,3 +46,21 @@ Source: Automated Data Collection with R
 elements: **<dt>** for keyword and **<dd>** for its description.
 
 * While **<div>** and **<span>** themselves do not change the appearance of the content they enclose, these tags are used to group parts of the document — the former is used to define groups across lines, tags, and paragraphs, while the latter is used for in-line grouping.
+
+* **CSS**: Cascading Style Sheets
+
+* Style definitions are commonly stored in separate * CSS files, and are later included via <link> tags in the header.
+
+* The purpose of CSS is to **separate** content from layout to improve the document’s accessibility.
+
+* Forms are introduced by the **<form>** tag and supported by other tags like <fieldset>, <input>, <textarea>, <select>, and <option> and their respective attributes.
+
+* **Query strings** always appear at the end of the URL and start with ?.
+
+* The **<script>** element is a container for scripts that enable HTML to include functionality from other programming languages. This other language will frequently be JavaScript.
+
+* **JavaScript** allows the browser to change the content and structure of the document after it has been loaded from the server, enabling user interaction and event handling.
+
+* JavaScript can appear broadly in **three forms**: explicitly in a <script> element, implicitly by referring to an external JavaScript within a <script> element, and implicitly as an event in an HTML element.
+
+* To begin a table we make use of **<table>**. We start new lines with **<tr>**. Within **<tr>**, we can either use **<td>** for defining cells or **<th>** for header cells.

@@ -68,3 +68,13 @@ elements: **<dt>** for keyword and **<dd>** for its description.
 * **Parsing** HTML occurs by the browser to display HTML content nicely, and also by parsers in R to construct useful representations of HTML documents in our programming environment.
 
 * **Reading** functions differ from parsing functions in that the former do not care to understand the formal grammar that underlies HTML but merely recognize the sequence of symbols included in the HTML file.
+
+* **readLines()** maps every line of the input file to a separate value in a character vector.
+
+* To achieve a useful representation of HTML files, we need to employ a program that understands the special meaning of the markup structures and reconstructs the implied hierarchy of an HTML file within some R-specific data structure. This representation is also referred to as the **Document Object Model (DOM)**.
+
+* **DOM** is a queryable data object that we can build from any HTML file and is useful for further processing of document parts.
+
+* **Parsers** belong to a general class of domain-specific programs that traverse over symbol sequences and reconstruct the semantic structure of the document within a data object of the programming environment.
+
+* 

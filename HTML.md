@@ -1,6 +1,46 @@
 Source: Automated Data Collection with R
 
-* HTML: HyperText Markup Language
+* **HTML**: HyperText Markup Language
 
-* Although each revision of HTML has established new features and restructured old ones, the
-basic grammar of HTML documents has not changed much over the years
+* Although each **revision** of HTML has established new features and restructured old ones, the basic grammar of HTML documents has not changed much over the years.
+
+* An HTML file is basically nothing but **plain text**.
+
+* What makes HTML so powerful is its **marked up structure**.
+
+* The markup definitions rely on predefined character sequences — the **tags** — that enclose parts of the text.
+
+* What you see in your browser is therefore not the HTML document itself but an **interpretation** of it.
+
+* To identify which parts of the source code correspond to which elements in the browser window and vice versa, we can use an **element inspector**, which is implemented in most browsers.
+
+* The combination of start tag, content, and end tag is called **element**.
+
+* **Attributes** enable the specification of options for how the content of a tag should be handled. Which attributes are permitted depends on the specific tag. Attributes are always placed within the start tag right after the tag name.
+
+* The <html> element is the root element that splits into **two branches**, <head> and <body>. <head> is followed by another branch called <title>.
+
+* **Comments** are marked by <!-- at the beginning and --> at the end.
+
+* There is an extensive list of **entities**, all starting with an ampersand (&) and ending with a semicolon (;).
+
+* The **anchor tag <a>** is what turns HTML from just a markup language into a hypertext markup language by enabling HTML documents to link to other documents.
+
+* The **<meta> tag** is an empty tag written in the head element of an HTML document.
+
+* In general, two attributes are specified in a meta element. The first attribute can be either **name** or http-equiv; the second is always **content**.
+
+* The **link tag** is used to link to and include information and external files.
+
+* The **<link> element** is empty and used within the <head> element.
+
+* Tags like **<b>, <i>, <strong>** are layout tags that refer to bold, italics, and strong emphasis.
+
+* The **<p> tag** labels its content as being a paragraph and ensures that line breaks are inserted before and after its content.
+
+* In order to define different levels of **headlines** — level 1 to level 6 — HTML provides a series of tags **<h1>, <h2>,…down to <h6>**.
+
+* Several tags exist to list content. They are used depending on whether they wrap around an **ordered list <ol>**, an **unordered list <ul>**, or a **description list <dl>**. The former two tags make use of nested **<li>** elements to define list items, while the latter needs two further
+elements: **<dt>** for keyword and **<dd>** for its description.
+
+* While **<div>** and **<span>** themselves do not change the appearance of the content they enclose, these tags are used to group parts of the document — the former is used to define groups across lines, tags, and paragraphs, while the latter is used for in-line grouping.

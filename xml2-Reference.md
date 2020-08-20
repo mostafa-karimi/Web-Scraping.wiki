@@ -1,3 +1,5 @@
+_Source:_ [https://xml2.r-lib.org/reference/index.html](https://xml2.r-lib.org/reference/index.html)
+
 ## xml2 Reference
 ### Read and write documents
 

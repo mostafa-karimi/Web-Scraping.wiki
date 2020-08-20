@@ -89,4 +89,4 @@ elements: **&lt;dt&gt;** for keyword and **&lt;dd&gt;** for its description.
 
 * **Package xml** (xml2)
 
-* DOM-style parsers first parses the entire target document and creates the DOM in a tree-like data structure of the C language. In this data structure every element that occurs in the HTML is now represented as its own entity, or as an individual **node**. All nodes taken together are referred to as the **node set**.
+* DOM-style parsers first parses the entire target document and creates the DOM in a **tree-like data structure** of the C language. In this data structure every element that occurs in the HTML is now represented as its own entity, or as an individual **node**. All nodes taken together are referred to as the **node set**.

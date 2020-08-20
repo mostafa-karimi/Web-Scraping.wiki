@@ -9,3 +9,6 @@ _Source: Automated Data Collection with R_
 * XML is data wrapped in **user-defined tags**.
 
 * **JSON**: JavaScript Object Notation
+
+* JSON is an increasingly popular **alternative** to XML for data exchange purposes that comes with some preferable features.
+
